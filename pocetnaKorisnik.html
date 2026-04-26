@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="icon" href="pictures/electric-car.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style2.css" />
+
+    <title>ZoomFleet</title>
+  </head>
+  <body>
+    <nav class="main_nav" id="topnav">
+      <div class="main_header_logo">
+        <a href=""><img src="pictures/electric-car.png" alt="" /></a>
+      </div>
+
+      <a id="homeLink" href="">Home</a>
+
+      <a href="cars.html">Cars</a>
+
+      <a id="faqLink" href="#FAQ">FAQ</a>
+
+      <a href="#footer">Contact</a>
+
+      <a href="login.html" class="split"
+        ><img src="pictures/user.png" alt=""
+      /></a>
+      <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+        <i class="fa fa-bars"></i>
+      </a>
+    </nav>
+    <div class="hero-section">
+      <div class="hero-content">
+        <h1>ZoomFleet</h1>
+        <h1>Rent a car today!</h1>
+      </div>
+    </div>
+    <div class="car-category">
+      <div class="card">
+        <h3>Benzin</h3>
+        <a href="#" class="button">See Now</a>
+      </div>
+      <div class="card">
+        <h3>Diesel</h3>
+        <a href="#" class="button">See Now</a>
+      </div>
+      <div class="card">
+        <h3>Electric</h3>
+        <a href="#" class="button">See Now</a>
+      </div>
+      <div class="card">
+        <h3>Hybrid</h3>
+        <a href="#" class="button">See Now</a>
+      </div>
+    </div>
+
+    <section id="FAQ" class="faq-section">
+      <h2>Frequently Asked Questions (FAQ)</h2>
+
+      <div class="faq-item">
+        <button class="faq-question">How can I book a car? ▼</button>
+        <div class="faq-answer">
+          <p>
+            You can book a car through our website or by contacting us via phone
+            or email.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What documents do I need for rental? ▼
+        </button>
+        <div class="faq-answer">
+          <p>You need a valid driver's license and an ID card or passport.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Are there mileage limits? ▼</button>
+        <div class="faq-answer">
+          <p>
+            Yes, certain rental plans have mileage limits. Please check the
+            terms and conditions.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What payment methods do you accept? ▼
+        </button>
+        <div class="faq-answer">
+          <p>We accept credit cards, debit cards, and cash payments.</p>
+        </div>
+      </div>
+    </section>
+    <footer id="footer" class="footer">
+      <div class="footer-content">
+        <p>📍 Adresa: Ulica 123, Zagreb, Hrvatska</p>
+        <p>📞 Telefon: +385 91 123 4567</p>
+        <p>📧 Email: info@rentacar.com</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="handler.js"></script>
+    <script>
+      sessionStorage.setItem("userType", "korisnik");
+    </script>
+  </body>
+</html>

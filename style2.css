@@ -1,0 +1,236 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.main_nav {
+  display: block;
+  background-color: #333; /* Tamna pozadina */
+  overflow: hidden;
+  padding: 0.5rem;
+  width: 100%; /* Protegni navigaciju cijelom širinom */
+  z-index: 10; /* Navigacija ostaje iznad ostalih elemenata */
+}
+
+/* Style the links inside the navigation bar */
+.main_nav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.main_nav a:hover {
+  background-color: #ddd;
+  color: black;
+  border-radius: 1.7rem;
+}
+
+/* Create a right-aligned (split) link inside the navigation bar */
+.main_nav a.split {
+  float: right;
+  background-color: #04aa6d;
+  color: white;
+  margin-right: 20px;
+}
+
+.main_nav .main_header_logo img {
+  width: 20px;
+  height: 20px;
+}
+.split {
+  border-radius: 1.5rem;
+}
+
+.hero-section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background-image: url("pictures/pexels-adrian-dorobantu-989175-2127733.jpg");
+  background-size: cover; /* Pokrij cijeli prostor sekcije */
+  background-position: center; /* Centriraj sliku */
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+.hero-content {
+  margin-top: -20%;
+  color: white;
+  z-index: 3;
+  font-size: larger;
+}
+.car-category {
+  flex: 1;
+  margin-bottom: 30px;
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  min-width: 100vw;
+}
+.card {
+  position: relative; /* Omogućava pozicioniranje pseudo-elementa */
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+  text-align: center;
+  padding: 15px;
+}
+.card h3,
+.card button {
+  position: relative;
+  z-index: 2;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* Tamni overlay sa 40% providnosti */
+  z-index: 1; /* Postavlja overlay ispred slike, ali iza teksta */
+  border-radius: 10px; /* Da se poklapa sa border-radius kartice */
+}
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+.card p {
+  font-size: 1rem;
+}
+.card:nth-child(1) {
+  background-image: url("pictures/benzin-car.jpg");
+}
+.card:nth-child(2) {
+  background-image: url("pictures/diesel-car.jpg");
+}
+.card:nth-child(3) {
+  background-image: url("pictures/electric-car.jpg");
+}
+.card:nth-child(4) {
+  background-image: url("pictures/hybrid.jpg");
+}
+
+.button {
+  text-decoration: none;
+  padding: 0.5em 1em;
+  background-color: #0ebac5;
+  border: none;
+  user-select: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: all 0.5s linear;
+  color: #fff;
+  z-index: 999;
+}
+
+.button:hover {
+  background-color: #1e183a;
+  border-radius: 0;
+  scale: 1.1;
+}
+
+.button::after {
+  content: "";
+  background: #0ebac5;
+  width: 0;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transition: all 0.5s linear;
+}
+.button:hover::after {
+  width: 100%;
+}
+.footer {
+  margin-top: 10%;
+  background-color: #333; /* Tamna pozadina */
+  color: white; /* Bijeli tekst */
+  text-align: center;
+  padding: 20px;
+  bottom: 0;
+  width: 100%;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: auto;
+  font-size: 16px;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+.faq-section {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.faq-section h2 {
+  text-align: center;
+  color: #333;
+}
+
+.faq-item {
+  margin: 10px 0;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 15px;
+  text-align: left;
+  border: none;
+  background-color: #af6b01;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+  background-color: #038a58;
+}
+
+.faq-answer {
+  display: none;
+  padding: 15px;
+  background-color: white;
+  border-left: 4px solid #04aa6d;
+  margin-top: 5px;
+  border-radius: 5px;
+}

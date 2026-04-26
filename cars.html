@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="icon" href="pictures/electric-car.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styleCars.css" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>Cars</title>
+  </head>
+  <body>
+    <nav id="main-nav" class="main_nav">
+      <div class="main_header_logo">
+        <a href=""><img src="pictures/electric-car.png" alt="" /></a>
+      </div>
+      <a href="#" id="homeLink">Home</a>
+
+      <a href="">Cars</a>
+
+      <a href="#" id="faqLink">FAQ</a>
+
+      <a href="#footer">Contact</a>
+
+      <a href="login.html" class="split"
+        ><img src="pictures/user.png" alt=""
+      /></a>
+    </nav>
+
+    <div class="car-category">
+      <div class="card">
+        <h3>Benzin</h3>
+        <a href="#" onclick="TyCars(`Gasoline`)" class="button">See Now</a>
+      </div>
+      <div class="card">
+        <h3>Diesel</h3>
+        <a href="#" onclick="TyCars(`Dizel`)" class="button">See Now</a>
+      </div>
+      <div class="card">
+        <h3>Electric</h3>
+        <a href="#" onclick="TyCars(`Electric`)" class="button">See Now</a>
+      </div>
+      <div class="card">
+        <h3>Hybrid</h3>
+        <a href="#" onclick="TyCars(`Hybrid`)" class="button">See Now</a>
+      </div>
+    </div>
+
+    <div class="container" id="vehicleContainer"></div>
+    <footer id="footer" class="footer">
+      <div class="footer-content">
+        <p>📍 Adresa: Ulica 123, Zagreb, Hrvatska</p>
+        <p>📞 Telefon: +385 91 123 4567</p>
+        <p>📧 Email: info@rentacar.com</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="handler.js"></script>
+  </body>
+</html>
